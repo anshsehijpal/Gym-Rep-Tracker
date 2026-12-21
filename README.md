@@ -1,6 +1,6 @@
 # Wrist Rep Counter
 
-ESP32 firmware for a wrist-mounted MPU6050 rep counter with a 128 × 64 SSD1306 OLED, two buttons, and vibration feedback. The display shows full and partial reps, calibration progress, and a rest countdown.
+ESP32 firmware for a wrist-mounted MPU6050 rep counter with a 128 × 64 SSD1306 OLED with two buttons. The display shows full and partial reps, calibration progress, and a rest countdown.
 
 ## Display modes
 
@@ -42,10 +42,8 @@ The sketch targets an ESP32 with two I2C controllers. Choose the Arduino board p
 | OLED I2C address | `0x3C` |
 | Power button | 32, switch to GND |
 | Rest button | 33, switch to GND |
-| Vibration driver control | 27, active HIGH |
 
-Buttons use internal pull-ups. Connect all grounds together. Power the modules according to their board specifications and use ESP32-compatible I2C logic levels. GPIO 27 controls a suitable motor driver; do not connect a vibration motor directly to the GPIO.
-
+Buttons use internal pull-ups. Connect all grounds together. Power the modules according to their board specifications and use ESP32-compatible I2C logic levels.
 ## PCB files
 
 The supplied [Gerber and drill ZIP](hardware/gerbertzip.zip) is included for PCB fabrication. See [hardware notes](hardware/README.md) for the layer list and verification status. The KiCad schematic and exported PNG/SVG images are included. A PCB layout source and schematic PDF are not included.
