@@ -14,6 +14,18 @@ Exported from the local `wssdf.kicad_sch` design. [Open the scalable SVG](docs/i
 
 ![Rep counter circuit schematic](docs/images/schematic.png)
 
+## 3D view
+
+[![Angled 3D view of the assembled PCB](docs/images/pcb-3d.png)](hardware/pcb-3d.stl)
+
+**[Open the interactive 3D model](hardware/pcb-3d.stl)** to rotate and zoom it on GitHub.
+
+| Top | Bottom |
+| --- | --- |
+| ![Top of the assembled PCB](docs/images/pcb-3d-top.png) | ![Bottom of the PCB](docs/images/pcb-3d-bottom.png) |
+
+Rendered from the KiCad layout. The plug-in modules, battery connector, and buttons are simplified models placed on the real pad positions, so check part heights and connector positions against your own modules before designing an enclosure.
+
 ## Repository layout
 
 ```text
@@ -24,8 +36,8 @@ tests/
   rep_cycle_test.cpp        Hardware-independent movement tests
 .github/workflows/tests.yml  GitHub Actions test job
 Makefile                    Local test command
-hardware/                   PCB fabrication archive, schematic, and notes
-docs/images/                OLED previews and schematic exports
+hardware/                   PCB fabrication archive, 3D model, schematic, and notes
+docs/images/                OLED previews, 3D renders, and schematic exports
 ```
 
 ## Hardware and pin assignments

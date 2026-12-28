@@ -13,6 +13,10 @@ The supplied ZIP contains files with the `wssdf` board prefix:
 
 The archive is preserved as supplied. Its file list was inspected; fabrication readiness, electrical correctness, and correspondence to the firmware pin assignments have not been verified.
 
+## 3D model
+
+[pcb-3d.stl](pcb-3d.stl) is the assembled board in millimetres. GitHub opens it in an interactive viewer. The board outline and holes come from the KiCad layout, whose pads, tracks, drills, and outline match the fabrication archive. The components are simplified, approximate models, not manufacturer CAD.
+
 ## Schematic
 
 The separately supplied local design is included as [wssdf.kicad_sch](wssdf.kicad_sch). Its symbols are embedded in the schematic; external project and PCB layout sources are not included.
